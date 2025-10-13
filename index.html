@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <title>Frontend Mentor | Recipe page</title>
+  </head>
+  <body class=" h-[100vh] bg-[var(--white-color)]">
+    <header class="*:m-25">
+          <div class="flex flex-col items-left justify-center gap-10 mt-17 w-">
+            <img src="/assets/images/image-omelette.jpeg" alt="image-omelette" class="rounded-2xl mb-12">
+            <div class="text-left">
+            <h1 class="text-7xl  mb-15">Simple Omelette Recipe</h1>
+            <p class="text-[33px] text-[#5f574e] mb-15">
+              An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+              to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+            </p>
+            </div>
+          </div>      
+    </header>
+
+    <section class="mx-auto p-6 max-w-[1400px]">
+      <aside class="bg-pink-50 border border-pink-100 rounded-2xl p-10 shadow-sm">
+        <h3 class="text-[#7b284f] px-12 text-4xl my-6">Preparation time</h3>
+
+        <ul class="space-y-2 text-[#854632] text-sm my-7">
+          <li class="flex items-center gap-10 px-15">
+            <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#854632]">Total:</span> Approximately 10 minutes</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-15">
+            <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#854632]">Preparation:</span> 5 minutes</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-15">
+            <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#854632]">Cooking:</span> 5 minutes</span>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+
+    <div class="mx-auto p-6 max-w-[1400px]">
+      <h1 class="text-4xl my-8 text-[#854632]">Ingredients</h1>
+      <ul class="space-y-2 text-[#302d2c] text-sm my-7">
+
+        <li class="flex items-center gap-10 px-3">
+          <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+          <span class="text-xl">2-3 large eggs</span>
+        </li>
+
+        <li class="flex items-center gap-10 px-3">
+          <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+          <span class="text-xl">Salt, to taste</span>
+        </li>
+
+        <li class="flex items-center gap-10 px-3">
+          <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+          <span class="text-xl">Pepper, to taste</span>
+        </li>
+
+        <li class="flex items-center gap-10 px-3">
+          <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+          <span class="text-xl">1 tablespoon of butter or oil</span>
+        </li>
+
+        <li class="flex items-center gap-10 px-3">
+          <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
+          <span class="text-xl">2-3 large eggs</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="px-15 py-4 bg-white">
+      <hr class="border-t border-gray-200"/>
+    </div>
+
+    <div class="mx-auto p-6 max-w-[1400px]">
+      <h1 class="text-4xl my-8 text-[#854632]">Instructions</h1>
+      <ol class="flex flex-col gap-10 text-[#302d2c] text-sm my-7">
+          <li class="flex items-center gap-10 px-25">
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#302d2c]">Beat the eggs:</span>
+            In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+            You can add a tablespoon of water or milk for a fluffier texture.</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-25">
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#302d2c]">Heat the pan:</span>
+            Place a non-stick frying pan over medium heat and add butter or oil.</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-25">
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#302d2c]">Cook the omelette:</span>
+            Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-25">
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#302d2c]">Add fillings (optional):</span>
+            When the eggs begin to set at the edges but are still slightly runny in the 
+            middle, sprinkle your chosen fillings over one half of the omelette.</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-25">
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#302d2c]">Fold and serve:</span>
+            As the omelette continues to cook, carefully lift one edge and fold it over the 
+            fillings. Let it cook for another minute, then slide it onto a plate.</span>
+          </li>
+
+          <li class="flex items-center gap-10 px-25">
+            <span class="text-[20px]"><span class="font-semibold text-xl text-[#302d2c]">Enjoy:</span>
+            Serve hot, with additional salt and pepper if needed.</span>
+          </li>
+        </ol>
+    </div>
+
+    <div class="px-15 py-4 bg-white">
+      <hr class="border-t border-gray-200"/>
+    </div>
+
+    <div class="mb-10 px-15">
+      <h1 class="text-4xl font-semibold my-8 px-8 text-[#854632]">Nutrition</h1>
+
+      <p class="my-6 px-8 text-xl text-gray-600">
+        The table below shows nutritional values per serving without the additional fillings.
+      </p>
+
+      <table class="w-screen text-2xl text-gray-800 border-separate">
+        <tbody>
+          <tr class="border-t border-gray-200">
+            <td class="py-3 px-8 font-medium">Calories</td>
+            <td class="py-3 px-8 text-left font-semibold text-[#854632]">277kcal</td>
+          </tr>
+          <tr class="border-t border-gray-200">
+            <td class="py-3 px-8 font-medium">Carbs</td>
+            <td class="py-3 px-8 text-left font-semibold text-[#854632]">0g</td>
+          </tr>
+          <tr class="border-t border-gray-200">
+            <td class="py-3 px-8 font-medium">Protein</td>
+            <td class="py-3 px-8 text-left font-semibold text-[#854632]">20g</td>
+          </tr>
+          <tr class="border-t border-b border-gray-200">
+            <td class="py-3 px-8 font-medium">Fat</td>
+            <td class="py-3 px-8 text-left font-semibold text-[#854632]">22g</td>
+          </tr>
+        </tbody>
+      </table>
+</div>
+
+
+    <div class="attribution flex justify-center gap-2">
+      Challenge by <a rel="noopener" href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>
+      Coded by <a href="#">Marwan Mostafa</a>
+    </div>
+  </body>
+</html>
