@@ -9,12 +9,12 @@
     <title>Frontend Mentor | Recipe page</title>
   </head>
   <body class=" h-[100vh] bg-[var(--white-color)]">
-    <header class="*:m-25">
-          <div class="flex flex-col items-left justify-center gap-10 mt-17 w-">
-            <img src="/assets/images/image-omelette.jpg" alt="image-omelette" class="rounded-2xl mb-12">
+    <header class="*:m-6 md:*:m-25">
+          <div class="flex flex-col items-left justify-center gap-10 mt-17">
+            <img src="assets/images/image-omelette.jpg" alt="image-omelette" class="rounded-2xl mb-12">
             <div class="text-left">
-            <h1 class="text-7xl  mb-15">Simple Omelette Recipe</h1>
-            <p class="text-[33px] text-[#5f574e] mb-15">
+            <h1 class="text-4xl md:text-7xl mb-8 md:mb-15">Simple Omelette Recipe</h1>
+            <p class="text-xl md:text-[33px] text-[#5f574e] mb-15">
               An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
               to perfection, optionally filled with your choice of cheese, vegetables, or meats.
             </p>
@@ -23,21 +23,21 @@
     </header>
 
     <section class="mx-auto p-6 max-w-[1400px]">
-      <aside class="bg-pink-50 border border-pink-100 rounded-2xl p-10 shadow-sm">
-        <h3 class="text-[#7b284f] px-12 text-4xl my-6">Preparation time</h3>
+      <aside class="bg-pink-50 border border-pink-100 rounded-2xl p-5 md:p-10 shadow-sm">
+        <h3 class="text-[#7b284f] px-2 md:px-12 text-3xl md:text-4xl my-6">Preparation time</h3>
 
         <ul class="space-y-2 text-[#854632] text-sm my-7">
-          <li class="flex items-center gap-10 px-15">
+          <li class="flex items-center gap-5 md:gap-10 px-2 md:px-15">
             <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
             <span class="text-[20px]"><span class="font-semibold text-xl text-[#854632]">Total:</span> Approximately 10 minutes</span>
           </li>
 
-          <li class="flex items-center gap-10 px-15">
+          <li class="flex items-center gap-5 md:gap-10 px-2 md:px-15">
             <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
             <span class="text-[20px]"><span class="font-semibold text-xl text-[#854632]">Preparation:</span> 5 minutes</span>
           </li>
 
-          <li class="flex items-center gap-10 px-15">
+          <li class="flex items-center gap-5 md:gap-10 px-2 md:px-15">
             <span class="mt-1 w-1 h-1 rounded-full bg-[#7b284f] flex-shrink-0"></span>
             <span class="text-[20px]"><span class="font-semibold text-xl text-[#854632]">Cooking:</span> 5 minutes</span>
           </li>
@@ -130,7 +130,7 @@
         The table below shows nutritional values per serving without the additional fillings.
       </p>
 
-      <table class="w-screen text-2xl text-gray-800 border-separate">
+      <table class="w-full text-lg md:text-2xl text-gray-800 border-separate">
         <tbody>
           <tr class="border-t border-gray-200">
             <td class="py-3 px-8 font-medium">Calories</td>
